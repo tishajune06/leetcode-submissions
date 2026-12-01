@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-24T10:31:52.340Z",
+  "updatedAt": "2026-12-01T17:33:24.706Z",
   "problems": [
     {
       "frontendId": "3",
@@ -184,6 +184,26 @@
           "path": "1704-determine-if-string-halves-are-alike/1704-determine-if-string-halves-are-alike.java",
           "sha": "a714607c5bbd7af0cbbe5ea84652a248c6357ca7",
           "lastSyncedAt": "2026-11-16T17:15:56.823Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1859",
+      "title": "Sorting the Sentence",
+      "slug": "sorting-the-sentence",
+      "problemName": "1859-sorting-the-sentence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sorting-the-sentence/",
+      "folderPath": "1859-sorting-the-sentence/",
+      "readmePath": "1859-sorting-the-sentence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1859-sorting-the-sentence.java",
+          "path": "1859-sorting-the-sentence/1859-sorting-the-sentence.java",
+          "sha": "4658a4383ca5634aad7673cedc78d040119992ed",
+          "lastSyncedAt": "2026-12-01T17:33:24.706Z"
         }
       ]
     },
