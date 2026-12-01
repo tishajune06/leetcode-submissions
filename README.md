@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 50 | 34 | 16 | 0 |
+| 51 | 35 | 16 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 35 |
+| 1 days | 3 days | 36 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-24 | 2 |
 | 2026-10-27 | 3 |
 | 2026-10-28 | 1 |
 | 2026-10-30 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-27 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 16 | 32% |
-| Binary Tree | 15 | 30% |
-| Tree | 15 | 30% |
+| Array | 16 | 31% |
+| Binary Tree | 15 | 29% |
+| Tree | 15 | 29% |
+| String | 12 | 24% |
 | Depth-First Search | 11 | 22% |
-| String | 11 | 22% |
 | Hash Table | 8 | 16% |
 | Two Pointers | 8 | 16% |
 | Breadth-First Search | 7 | 14% |
@@ -56,6 +56,7 @@ Contains topicwise list of solved problems.
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 7 |
+| [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Cartesian Tree](Topics/cartesian-tree/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Database](Topics/database/) | 5 |
@@ -76,9 +77,9 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 4 |
+| [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 16 |
 | [Trie](Topics/trie/) | 1 |
