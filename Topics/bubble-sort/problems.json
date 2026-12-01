@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bubble-sort",
+    "name": "Bubble Sort",
+    "tagId": "79848"
+  },
+  "updatedAt": "2026-12-01T17:33:24.706Z",
+  "problems": [
+    {
+      "frontendId": "1859",
+      "title": "Sorting the Sentence",
+      "slug": "sorting-the-sentence",
+      "problemName": "1859-sorting-the-sentence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sorting-the-sentence/",
+      "folderPath": "1859-sorting-the-sentence/",
+      "readmePath": "1859-sorting-the-sentence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1859-sorting-the-sentence.java",
+          "path": "1859-sorting-the-sentence/1859-sorting-the-sentence.java",
+          "sha": "4658a4383ca5634aad7673cedc78d040119992ed",
+          "lastSyncedAt": "2026-12-01T17:33:24.706Z"
+        }
+      ]
+    }
+  ]
+}
