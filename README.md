@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 51 | 35 | 16 | 0 |
+| 52 | 36 | 16 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 36 |
+| 2 days | 3 days | 37 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-27 | 3 |
 | 2026-10-28 | 1 |
 | 2026-10-30 | 1 |
 | 2026-11-10 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-11-24 | 1 |
 | 2026-11-27 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 16 | 31% |
+| Array | 17 | 33% |
 | Binary Tree | 15 | 29% |
 | Tree | 15 | 29% |
-| String | 12 | 24% |
-| Depth-First Search | 11 | 22% |
-| Hash Table | 8 | 16% |
-| Two Pointers | 8 | 16% |
-| Breadth-First Search | 7 | 14% |
+| String | 12 | 23% |
+| Depth-First Search | 11 | 21% |
+| Hash Table | 8 | 15% |
+| Two Pointers | 8 | 15% |
+| Breadth-First Search | 7 | 13% |
+| Math | 6 | 12% |
 | Database | 5 | 10% |
-| Linked List | 5 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 16 |
+| [Array](Topics/array/) | 17 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
 | [Binary Tree](Topics/binary-tree/) | 15 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 5 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
